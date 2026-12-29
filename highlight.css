@@ -1,0 +1,40 @@
+/* Colours for highlighted code, on a light background. Copy this into your
+   theme's or site's assets and change the colours here. */
+:root {
+  --code-comment: #5f6368;
+  --code-keyword: #a0208c;
+  --code-string: #1a6b2f;
+  --code-number: #9a4a00;
+  --code-name: #0b57a4;
+  --code-builtin: #6a3fb5;
+  --code-deleted: #b3261e;
+}
+
+/* Comments */
+.highlight :is(.c, .ch, .cm, .cp, .cpf, .c1, .cs) { color: var(--code-comment); font-style: italic; }
+
+/* Keywords, and operators that are words, such as "and" */
+.highlight :is(.k, .kc, .kd, .kn, .kp, .kr, .kt, .ow) { color: var(--code-keyword); }
+
+/* Strings */
+.highlight :is(.s, .sa, .sb, .sc, .dl, .sd, .s2, .se, .sh, .si, .sx, .sr, .s1, .ss, .ld) { color: var(--code-string); }
+
+/* Numbers */
+.highlight :is(.m, .mb, .mf, .mh, .mi, .mo, .il) { color: var(--code-number); }
+
+/* Functions, classes, HTML tags, YAML and JSON keys */
+.highlight :is(.nf, .fm, .nc, .nn, .nt, .nd, .ne) { color: var(--code-name); }
+
+/* Built-in names, variables and attributes */
+.highlight :is(.nb, .bp, .na, .no, .nv, .vc, .vg, .vi, .vm) { color: var(--code-builtin); }
+
+/* Shell prompts and output */
+.highlight :is(.gp, .go) { color: var(--code-comment); }
+
+/* Diffs */
+.highlight .gd { color: var(--code-deleted); }
+.highlight .gi { color: var(--code-string); }
+.highlight :is(.gh, .gu) { color: var(--code-name); }
+
+.highlight .gs { font-weight: bold; }
+.highlight .ge { font-style: italic; }
